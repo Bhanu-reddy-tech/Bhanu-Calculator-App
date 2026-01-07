@@ -1,0 +1,85 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin:0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-image: url("https://www.yankodesign.com/images/design_news/2022/03/this-minimalist-calculator-concept-can-also-hold-your-pens-when-not-in-use/flip-calculator-1.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+ 
+h2{
+    text-align: center;
+    color: aliceblue;
+    text-transform: capitalize;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+ 
+.calculator {
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: rgba(240, 99, 18, 0.9);
+  box-shadow: 0 0 20px rgb(0, 0, 0,0.9);
+ 
+}
+ 
+#display {
+  width: 95%;
+  height: 50px;
+  font-size: 30px;
+  text-align: right;
+  margin-bottom: 15px;
+  color: rgb(255, 255, 255);
+  border-radius: 10%;
+  border: none;
+  padding-right: 5%;
+}
+ 
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+ 
+button {
+  height: 50px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10%;
+  cursor: pointer;
+}
+ 
+button:hover {
+  opacity: 0.8;
+}
+ 
+.op {
+  background: rgba(222, 15, 15, 0.591);
+  color: rgb(11, 234, 234);
+}
+ 
+.equal {
+  color: white;
+  background: #88f436;
+}
+ 
+.clear {
+  background: #9ef436;
+  color: white;
+  grid-column: span 2;
+}
+ 
+.back{
+   background: #a8f436;  
+   color: white;
+}
+ 
+.zero {
+  grid-column: span 2;
+}
+ 
+ 
